@@ -1,0 +1,25 @@
+# dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# local data: saved leads and workspace state (contains personal data)
+.data/
+
+# secrets: copy .env.example to .env and fill it in
+.env
+.env.*
+!.env.example
+
+# logs and OS files
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.vercel
+
+# editor settings
+.vscode/
